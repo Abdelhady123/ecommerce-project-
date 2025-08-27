@@ -1,0 +1,253 @@
+# Copyright (C) 2025 Hsoub Academy
+# This file is distributed under the same license as the StoreFront Child theme.
+msgid ""
+msgstr ""
+"Project-Id-Version: StoreFront Child 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/storefront-child\n"
+"POT-Creation-Date: 2025-07-03T14:36:18+02:00\n"
+"PO-Revision-Date: 2025-07-03 15:50+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+"X-Domain: storefront-child\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "StoreFront Child"
+msgstr "القالب الابن"
+
+#. Description of the theme
+#: style.css
+msgid "Child Theme for StoreFront"
+msgstr "القالب التابع ل StoreFront"
+
+#. Author of the theme
+#: style.css
+msgid "Hsoub Academy"
+msgstr "أكاديمية حسوب"
+
+#: functions.php:57
+msgid "From:"
+msgstr "من:"
+
+#: functions.php:60
+msgid "To:"
+msgstr "الى"
+
+#: functions.php:68
+msgid "Starts at:"
+msgstr "يبدأ في:"
+
+#: functions.php:71
+msgid "Ends at:"
+msgstr "ينتهي عند:"
+
+#: functions.php:77
+msgid "Time Zone:"
+msgstr "المنطقة الزمنية:"
+
+#: functions.php:92
+msgid "All Rights Reserved &copy; "
+msgstr "جميع الحقوق محفوظة ©"
+
+#: functions.php:124
+msgid "Sale!"
+msgstr "خصم"
+
+#: inc/header-display.php:7
+msgid "Header Display"
+msgstr "لون روابط الرأس"
+
+#: inc/header-display.php:22
+msgid "Header Theme"
+msgstr "قالب الراس"
+
+#: inc/header-display.php:23
+msgid "Change the header display theme"
+msgstr "تغير طريقة عرض الراس"
+
+#: inc/header-display.php:25
+msgid "Theme 1"
+msgstr "قالب1"
+
+#: inc/header-display.php:26
+msgid "Theme 2"
+msgstr "قالب2"
+
+#: inc/header-display.php:27
+msgid "Theme 3"
+msgstr "قالب3"
+
+#: inc/header-display.php:28
+msgid "Theme 4"
+msgstr "قالب4"
+
+#: inc/product-display.php:7
+msgid "Product Display"
+msgstr "عرض المنتج"
+
+#: inc/product-display.php:25
+msgid "Product Theme"
+msgstr "قالب المنتج"
+
+#: inc/product-display.php:26
+msgid "Change the products display in the product archive page"
+msgstr "تغيير عرض المنتجات في صفحة أرشيف المنتجات"
+
+#: inc/product-display.php:28
+msgid "Top"
+msgstr "اعلى"
+
+#: inc/product-display.php:29
+msgid "Bottom"
+msgstr "اسفل"
+
+#: inc/product-display.php:30
+msgid "Above"
+msgstr "فوق"
+
+#: inc/share-buttons.php:24
+msgid "Share"
+msgstr "مشاركة"
+
+#: inc/share-buttons.php:34
+msgid "Tweet"
+msgstr "سقسقة"
+
+#: inc/share-buttons.php:44
+msgid "Pin_it"
+msgstr "ثبتها"
+
+#: inc/share-buttons.php:54
+msgid "Linkedin"
+msgstr "لينكدان"
+
+#: inc/share-buttons.php:64
+msgid "Whatsapp"
+msgstr "واتس اب"
+
+#: inc/share-buttons.php:74
+msgid "Email it"
+msgstr "أرسله بالبريد الإلكتروني"
+
+#: inc/share-buttons.php:93
+msgid "WooCommerce Advanced"
+msgstr "ووكومرس المتقدم"
+
+#: inc/share-buttons.php:97
+msgid "Social Share"
+msgstr "المشاركة الاجتماعية"
+
+#: inc/share-buttons.php:115
+msgid "Facebook"
+msgstr "فيسبوك"
+
+#: inc/share-buttons.php:116
+msgid "Hide or Show Facebook share icon"
+msgstr "إخفاء أو إظهار أيقونة المشاركة على فيسبوك"
+
+#: inc/share-buttons.php:133
+msgid "Twitter"
+msgstr "تويتر"
+
+#: inc/share-buttons.php:134
+msgid "Hide or Show Twitter share icon"
+msgstr "إخفاء أو إظهار أيقونة المشاركة على تويتر"
+
+#: inc/share-buttons.php:151
+msgid "Pinterest"
+msgstr "بينتريست"
+
+#: inc/share-buttons.php:152
+msgid "Hide or Show Pinterest share icon"
+msgstr "إخفاء أو إظهار أيقونة مشاركة Pinterest"
+
+#: inc/share-buttons.php:169
+msgid "WhatsApp"
+msgstr "واتساب"
+
+#: inc/share-buttons.php:170
+msgid "Hide or Show WhatsApp share icon"
+msgstr "إخفاء أو إظهار أيقونة مشاركة WhatsApp"
+
+#: inc/share-buttons.php:187
+msgid "LinkedIn"
+msgstr "لينكدان"
+
+#: inc/share-buttons.php:188
+msgid "Hide or Show LinkedIn share icon"
+msgstr "إخفاء أو إظهار أيقونة مشاركة WhatsApp"
+
+#: inc/share-buttons.php:205
+msgid "Email"
+msgstr "أرسله بالبريد الإلكتروني"
+
+#: inc/share-buttons.php:206
+msgid "Hide or Show Email share icon"
+msgstr "إخفاء أو إظهار أيقونة المشاركة على تويتر"
+
+#: inc/wcp-online-summit.php:22
+msgid "Reserve Your Spot"
+msgstr "احجز مكانك"
+
+#: inc/wcp-online-summit.php:45 inc/wcp-online-summit.php:119
+msgid "Online Summit"
+msgstr "القمة عبر الإنترنت"
+
+#: inc/wcp-online-summit.php:135
+msgid "Online Summit Name"
+msgstr "اسم القمة عبر الإنترنت"
+
+#: inc/wcp-online-summit.php:136
+msgid "Enter the online summit name or title."
+msgstr "أدخل اسم أو عنوان القمة عبر الإنترنت."
+
+#: inc/wcp-online-summit.php:141
+msgid "Starting Time"
+msgstr "وقت البدء"
+
+#: inc/wcp-online-summit.php:142
+msgid "Enter the exact hour for the start."
+msgstr "أدخل الساعة المحددة للبدء."
+
+#: inc/wcp-online-summit.php:147
+msgid "Ending Time"
+msgstr "وقت الانتهاء"
+
+#: inc/wcp-online-summit.php:148
+msgid "Enter the exact hour for the end."
+msgstr "أدخل الساعة المحددة لنهاية الوقت."
+
+#: inc/wcp-online-summit.php:153
+msgid "Time Zone"
+msgstr "وقت الانتهاء"
+
+#: inc/wcp-online-summit.php:154
+msgid "Enter the summit time zone."
+msgstr "أدخل التواريخ التي ستبدأ فيها القمة وتنتهي"
+
+#: inc/wcp-online-summit.php:160
+msgid "Summit Date Range"
+msgstr "نطاق تاريخ القمة"
+
+#: inc/wcp-online-summit.php:161
+msgid "Enter in which dates the summit will start and finish"
+msgstr "أدخل التواريخ التي ستبدأ فيها القمة وتنتهي"
+
+#: inc/wcp-online-summit.php:162
+msgctxt "placeholder"
+msgid "From&hellip;"
+msgstr "من&hellip;"
+
+#: inc/wcp-online-summit.php:165
+msgctxt "placeholder"
+msgid "To&hellip;"
+msgstr "إلى&hellip;"
+
+#: woocommerce/archive-product.php:101
+msgid "Best Selling Products"
+msgstr "أفضل المنتجات مبيعا"

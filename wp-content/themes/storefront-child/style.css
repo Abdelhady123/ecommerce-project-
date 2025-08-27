@@ -1,0 +1,38 @@
+/*
+Theme Name:     StoreFront Child
+Description:    Child Theme for StoreFront
+Author:         Hsoub Academy
+Version:        1.0.0
+Template:       storefront
+*/
+.site-header{
+    background-color: #f2f2f2;
+}
+.summit-title{
+    margin: 0;
+    font-size: 65px;
+    font-weight: 600;
+}
+
+.summit-dates{
+    font-size: 26px;
+}
+.product-type-wcp_online_summit .storefront-breadcrumb{
+    margin: 10px 0;
+}
+
+.site-footer{
+    padding: 0;
+}
+.site-info{
+    text-align: center;
+    padding: 15px;
+}
+.shop-sub-header{
+    text-align: center;
+    font-weight: 700;
+    margin: 5px 0;
+}
+.shop-thumbnail-wrap{
+    position: relative;
+}
